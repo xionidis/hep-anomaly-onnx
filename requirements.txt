@@ -1,0 +1,8 @@
+torch
+onnx
+onnxscript
+onnxruntime
+numpy
+pandas
+scikit-learn
+matplotlib
